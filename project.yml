@@ -17,6 +17,7 @@ targets:
     platform: macOS
     sources:
       - IFFQuickLook
+      - Resources/AppIcon.icon
     dependencies:
       - target: IFFPreviewExtension
       - target: IFFThumbnailExtension
